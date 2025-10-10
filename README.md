@@ -6,7 +6,7 @@ Method 1: Simple File Opening
 Open index.html in your web browser
 
 Double-click the file, or
-## live link-->https://coderarmy-five.vercel.app/
+## live link-->https://csshack-a8ad.vercel.app/
 
 Right-click → Open With → Your Browser
 🌐 Website Sitemap & Navigation Flow
